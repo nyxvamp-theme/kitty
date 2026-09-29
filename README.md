@@ -16,12 +16,15 @@ a minimalist theme collection, inspired by a blend of gothic and emo aesthetics 
 
 <img src="./assets/nyxvamp-radiance.png" />
 
+4. **jhujuba**: pink-tinted mid-dark theme, sweeter than veil.
+
 ## usage
 
 1. downloads files
  - `nyxvamp-veil.conf`
  - `nyxvamp-obsidian.conf`
  - `nyxvamp-radiance.conf`
+ - `nyxvamp-jhujuba.conf`
 2. place into the warp terminal themes directory
  - unix: `~/.config/kitty/`
 3. issue the theme
